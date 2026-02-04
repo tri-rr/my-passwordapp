@@ -1,0 +1,45 @@
+.chiffre{
+    font-size: 7vh;
+    position: relative;
+    width: 180px;
+    height: 180px;
+    background: black;
+    
+}
+.segment{
+    position: absolute;
+    background:black;
+    border-bottom-left-radius: ;
+    border-bottom-right-radius: ;
+    border-top-left-radius: ;
+    border-top-right-radius: ;
+
+}
+
+
+.a, .d, .g {
+  width: 60px;
+  height: 15px;
+  left: 10px;
+}
+
+.a { top:20px; left:50px; }
+.g { top: 90px; left:50px;}
+.d { bottom:15px; left: 50px; }
+
+.b, .c, .e, .f {
+  width: 15px;
+  height: 60px;
+}
+
+.b { top: 30px; right:50px; }
+.c { bottom: 20px; right: 50px; }
+.e { bottom: 20px; left:30px; }
+.f { top:30px; left:30px; }
+
+.b,.a,.g,.e,.d{
+    background: red;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 10px solid red;
+}
